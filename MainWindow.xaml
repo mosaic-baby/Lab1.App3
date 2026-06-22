@@ -1,0 +1,31 @@
+﻿<Window x:Class="Lab1App3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lab1App3"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="300" Width="1300">
+    <Grid Margin="10">
+
+        <!-- Добавлены DisplayMemberPath и SelectionChanged -->
+        <ListBox x:Name="planetslist" 
+                 FontSize="16" 
+                 ScrollViewer.VerticalScrollBarVisibility="Auto" 
+                 Margin="25,26,1087,24" 
+                 DisplayMemberPath="Title" 
+                 SelectionChanged="ListBox_SelectionChanged" />
+
+        <Border BorderBrush="Black" BorderThickness="1" Margin="252,26,58,24"/>
+
+        <TextBlock x:Name="planetsinfo" 
+                   HorizontalAlignment="Left" 
+                   Margin="266,0,0,0" 
+                   TextWrapping="Wrap" 
+                   VerticalAlignment="Center" 
+                   Height="185" 
+                   Width="921" 
+                   FontSize="16"/>
+
+    </Grid>
+</Window>
